@@ -6,7 +6,6 @@
 */
 
 "use strict";
-require('promise');
 var Datastore = null;
 
 module.exports.CreateDB = function(meshserver) {
